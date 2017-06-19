@@ -37,3 +37,25 @@ var rf = function(custID,values){
     return sum;
 };
 db.custom.mapReduce(mf,rf,{out:"result"});
+
+
+
+Another example of Map Reduce ::  
+
+ String  mapf = function(){     
+                     var values = this.docText.toLowerCase();     
+                     var count = 0;     
+                     if(values != null && values!=      && values.length>1){     
+                         
+                     count = values.split(    searchQuery    .toLowerCase()).length - 1;     
+                            
+                     }    
+                     if(count > 0){      
+                     emit(this.docID,count);}      
+                 };    
+				 
+        String reduceMap =    function(key,values){      
+                         
+                 return values;      
+                    
+                 };     
