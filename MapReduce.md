@@ -42,7 +42,7 @@ db.custom.mapReduce(mf,rf,{out:"result"});
 
 Another example of Map Reduce ::  
 
- String  mapf = function(){     
+ String  mapf = function(){       
                      var values = this.docText.toLowerCase();     
                      var count = 0;     
                      if(values != null && values!=      && values.length>1){     
